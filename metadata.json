@@ -1,0 +1,6 @@
+{
+  "name": "BizLedger",
+  "description": "Business Finance & Inventory Manager - A simple, fast mobile ledger for small shop owners to track revenue, inventory, sales, clients, and debts offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
